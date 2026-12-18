@@ -1,4 +1,10 @@
-const herois = [{name: 'Frodo', xp: 8000}, {name: 'Sam', xp: 5500}, {name: 'Merry', xp: 1300}, {name: 'Pippin', xp: 2400}];
+const herois = [
+    {name: 'Frodo', xp: 8000}, 
+    {name: 'Sam', xp: 5500}, 
+    {name: 'Merry', xp: 1300}, 
+    {name: 'Pippin', xp: 2400}
+];
+
 for (const heroi of herois) {
     
     let level;
@@ -20,7 +26,7 @@ for (const heroi of herois) {
     } else {
         level = 'Radiante';
     }
-    console.log(`O Herói de nome ${heroi.name} está no nível de ${level}`); 
+    console.log(`O herói de nome ${heroi.name} está no nível de ${level}`); 
 }
 
  // Exibe o nível do herói no console
