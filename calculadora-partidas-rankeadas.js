@@ -1,5 +1,5 @@
 const jogadores = [
-    {nome: 'Frodo', vitorias: 8, derrotas: 2},
+    {nome: 'Frodo', vitorias: 155, derrotas: 5},
     {nome: 'Sam', vitorias: 15, derrotas: 5},
     {nome: 'Merry', vitorias: 25, derrotas: 10},
     {nome: 'Pippin', vitorias: 55, derrotas: 20},
